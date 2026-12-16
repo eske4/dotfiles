@@ -22,5 +22,9 @@ hl.config({
 			passes = 2,
 			vibrancy = 0.1696,
 		},
+
+		wobble = {
+				enabled = true,
+		},
 	},
 })
