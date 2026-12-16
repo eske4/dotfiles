@@ -1,4 +1,9 @@
 [bar.default]
+position = "top"
+start = ["launcher", "wallpaper", "workspaces", "taskbar"]
+center = ["clock"]
+end = ["media", "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "control-center", "session"]
+
 radius = 23
 scale = 1.2000000104308128
 thickness = 32
@@ -10,15 +15,15 @@ source = "wallpaper"
 wallpaper_path = "~/Pictures/Wallpapers"
 wallpaper_scheme = "m3-tonal-spot"
 
-    [theme.templates]
-    builtin_ids = [ "gtk3", "hyprland", "kcolorscheme", "kitty", "qt", "starship" ]
-    community_ids = [ "pywalfox", "libreoffice", "neovim", "obsidian", "steam", "fastfetch", "fzf" ]
+[theme.templates]
+builtin_ids = ["gtk3", "hyprland", "kcolorscheme", "kitty", "qt", "starship"]
+community_ids = ["pywalfox", "libreoffice", "neovim", "obsidian", "steam", "fastfetch", "fzf"]
 
 [wallpaper]
 directory = "~/Pictures/Wallpapers"
 
-    [wallpaper.default]
-    path = "~/Pictures/Wallpapers/default.png"
+[wallpaper.default]
+path = "~/Pictures/Wallpapers/default.png"
 
-    [wallpaper.last]
-    path = "~/Pictures/Wallpapers/default.png"
+[wallpaper.last]
+path = "~/Pictures/Wallpapers/default.png"
