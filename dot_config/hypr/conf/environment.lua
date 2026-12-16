@@ -26,3 +26,6 @@ hl.env("HYPRCURSOR_SIZE", "24")
 
 -- Make programs visible for dolphin
 hl.env("XDG_MENU_PREFIX", "arch-")
+
+-- AUTO setup GTK theme
+hl.env("GTK_THEME", "adw-gtk3")
